@@ -38,6 +38,7 @@ While applying to different companies, it can become difficult to remember which
 
 ## Project Structure
 
+```text
 Placement-Application-Tracker/
 │
 ├── backend/
@@ -49,9 +50,10 @@ Placement-Application-Tracker/
 │   │   └── Application.js
 │   ├── routes/
 │   │   └── applicationRoutes.js
-│   ├── server.js
+│   ├── .gitignore
 │   ├── package.json
-│   └── package-lock.json
+│   ├── package-lock.json
+│   └── server.js
 │
 ├── frontend/
 │   ├── public/
@@ -61,8 +63,11 @@ Placement-Application-Tracker/
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
+│   ├── .gitignore
+│   ├── .oxlintrc.json
 │   ├── index.html
 │   ├── package.json
+│   ├── package-lock.json
 │   └── vite.config.js
 │
 ├── screenshots/
@@ -71,7 +76,7 @@ Placement-Application-Tracker/
 │
 ├── .gitignore
 └── README.md
-
+```
 ## How to Run the Project
 
 ### Requirements
