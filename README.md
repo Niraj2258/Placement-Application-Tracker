@@ -19,6 +19,16 @@ While applying to different companies, it can become difficult to remember which
 
 ![Placement Application Tracker Dashboard](screenshots/dashboard.png)
 
+## Application Screenshots
+
+### Dashboard
+
+![Placement Application Tracker Dashboard](screenshots/dashboard.png)
+
+### Application Management
+
+![Application Management](screenshots/application-management.png)
+
 ## Technologies Used
 
 - **Frontend:** React, HTML, CSS, JavaScript
@@ -28,21 +38,39 @@ While applying to different companies, it can become difficult to remember which
 
 ## Project Structure
 
-```text
 Placement-Application-Tracker/
+│
 ├── backend/
 │   ├── config/
+│   │   └── db.js
 │   ├── controllers/
+│   │   └── applicationController.js
 │   ├── models/
+│   │   └── Application.js
 │   ├── routes/
-│   ├── .env
-│   └── server.js
+│   │   └── applicationRoutes.js
+│   ├── server.js
+│   ├── package.json
+│   └── package-lock.json
+│
 ├── frontend/
+│   ├── public/
 │   ├── src/
-│   └── package.json
+│   │   ├── assets/
+│   │   ├── App.jsx
+│   │   ├── App.css
+│   │   ├── index.css
+│   │   └── main.jsx
+│   ├── index.html
+│   ├── package.json
+│   └── vite.config.js
+│
+├── screenshots/
+│   ├── dashboard.png
+│   └── application-management.png
+│
 ├── .gitignore
 └── README.md
-```
 
 ## How to Run the Project
 
