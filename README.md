@@ -15,6 +15,10 @@ While applying to different companies, it can become difficult to remember which
 - **Filter:** View applications based on their current status.
 - **Dashboard:** Get a quick overview of total applications, applied positions, interviews, and selections.
 
+## Application Screenshot
+
+![Placement Application Tracker Dashboard](screenshots/dashboard.png)
+
 ## Technologies Used
 
 - **Frontend:** React, HTML, CSS, JavaScript
@@ -102,15 +106,17 @@ I tested the main features of the application to make sure they work as expected
 
 ## Code0 Assistance
 
-During development, I used Code0 to get assistance with selected development tasks and understand parts of the implementation.
+During development, I used Code0 to assist with selected implementation and code-review tasks. I independently checked the suggestions and verified the application by running and testing it.
 
-I reviewed the suggestions and checked the functionality by running the application and testing the relevant features.
+The following activities were completed:
 
-The following activities will be documented with the actual tasks completed:
+1. **Backend setup:** Used Code0 to understand the Express backend structure and server configuration. Independently verified that the backend connected to MongoDB and started successfully.
 
-1. Backend setup and Express server implementation.
-2. [Add another Code0-assisted activity.]
-3. [Add another Code0-assisted activity.]
+2. **Mongoose model review:** Used Code0 to review the Application schema, including required fields, data types, allowed status values, defaults, and timestamps. Compared its explanation with the actual model code.
+
+3. **Frontend code review:** Used Code0 to review the React application, including CRUD operations, search, status filtering, dashboard statistics, and frontend-backend API communication. Independently verified the main application features by testing them in the browser.
+
+Code0 was used as a development assistant, while I reviewed the suggestions and tested the application functionality.
 
 ## Future Improvements
 
